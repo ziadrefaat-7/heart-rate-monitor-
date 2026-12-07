@@ -23,3 +23,5 @@ To build a simple electronic system that measures and displays heart rate.
 ---
 Developed by Ziad Refaat
 Computer Science Student - Innovation University (IU)
+_____________________
+![Heart Rate Monitor](./AD155656-34A4-4D47-8C22-FE4F5AD5A2AE.png)
